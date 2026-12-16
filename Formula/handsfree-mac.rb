@@ -2,8 +2,8 @@
 class HandsfreeMac < Formula
   desc "MCP server that lets AI agents control macOS apps through accessibility APIs"
   homepage "https://github.com/Diaszano/handsfree-mac"
-  url "https://github.com/Diaszano/handsfree-mac/releases/download/v1.1.1/handsfree-mac-1.1.1.tar.gz"
-  sha256 "867001f8111134d6a76ef9f96076053c0cc68ef62a0fc6a2dc7f14fac3fcb382"
+  url "https://github.com/Diaszano/handsfree-mac/releases/download/v1.2.0/handsfree-mac-1.2.0.tar.gz"
+  sha256 "3d7db32e3e20ad9afbbfb462bc9426d867adea8b3e5dbda65b5f347817b7c3e2"
   license "MIT"
 
   livecheck do
