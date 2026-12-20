@@ -2,8 +2,8 @@
 class HandsfreeMac < Formula
   desc "MCP server that lets AI agents control macOS apps through accessibility APIs"
   homepage "https://github.com/Diaszano/handsfree-mac"
-  url "https://github.com/Diaszano/handsfree-mac/releases/download/v1.3.1/handsfree-mac-1.3.1.tar.gz"
-  sha256 "687bd2b3dbb9ce9366693d96eae452f1a0314d1f0aaa00b92e314b7a2488c69a"
+  url "https://github.com/Diaszano/handsfree-mac/releases/download/v1.4.0/handsfree-mac-1.4.0.tar.gz"
+  sha256 "96b4788e9c42e96d355e33f53db978a8da968a86a5a67d5ba3ba7965b57cbad5"
   license "MIT"
 
   livecheck do
@@ -14,9 +14,7 @@ class HandsfreeMac < Formula
   depends_on macos: :ventura
 
   def install
-    # The server finds screenshot-helper next to argv[0], so both live in libexec behind an absolute-path wrapper.
-    libexec.install "handsfree-mac", "screenshot-helper"
-    bin.write_exec_script libexec/"handsfree-mac"
+    bin.install "handsfree-mac", "screenshot-helper"
   end
 
   def caveats
@@ -27,6 +25,6 @@ class HandsfreeMac < Formula
   end
 
   test do
-    assert_path_exists libexec/"screenshot-helper"
+    assert_path_exists bin/"screenshot-helper"
   end
 end
