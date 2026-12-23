@@ -2,16 +2,16 @@
 class HandsfreeMac < Formula
   desc "MCP server that lets AI agents control macOS apps through accessibility APIs"
   homepage "https://github.com/Diaszano/handsfree-mac"
-  url "https://github.com/Diaszano/handsfree-mac/releases/download/v1.4.2/handsfree-mac-1.4.2.tar.gz"
-  sha256 "86679319776be1814b49d69685827c42bf4b24c3006d71e67cfdd597fd88d736"
-  license "MIT"
+  url "https://github.com/Diaszano/handsfree-mac/releases/download/v1.4.3/handsfree-mac-1.4.3.tar.gz"
+  sha256 "3af87d93a4cfff49733d1a1ffe6ac1548dfb94d8f5b51847e8ddce8b0d385543"
+  license "BUSL-1.1"
 
   livecheck do
     url :stable
     strategy :github_latest
   end
 
-  depends_on macos: :ventura
+  depends_on macos: :sequoia
 
   def install
     bin.install "handsfree-mac", "screenshot-helper"
